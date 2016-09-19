@@ -11,3 +11,5 @@ To obtain correspondence between original SVN revisions and git commits add the 
     fetch = +refs/notes/*:refs/notes/*
 
 After that run `git fetch --all`.
+
+As the result, the `git log` command will show the SVN revisions as notes.
