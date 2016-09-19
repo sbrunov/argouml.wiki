@@ -2,7 +2,14 @@ Welcome to the ArgoUML wiki!
 
 ## Description
 
-This repository is just a «git cloned» repository of [the original SVN one](http://argouml.tigris.org/svn/argouml) (up to revision 19961).
+This repository is just a «git cloned» (imported) repository of [the original SVN one](http://argouml.tigris.org/svn/argouml) (up to revision 19961).
+
+[The one time import](https://subgit.com/remote-book.html#7) has been done with [SubGit](https://subgit.com/):
+```shell
+$ subgit --version
+SubGit version 3.2.2 ('Bobique') build #3603
+  (c) TMate Software 2012-2016 (http://subgit.com/)
+```
 
 ## How to obtain original SVN revisions?
 
